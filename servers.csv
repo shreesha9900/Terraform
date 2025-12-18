@@ -1,0 +1,3 @@
+key,instance_name,vpc_name,vpc_cidr,subnet_name,subnet_cidr,instance_type,ami_id,key_name,admin_username,admin_password
+vm1,build-ec2-1,my-vpc,10.100.0.0/16,my-subnet,10.100.1.0/24,t3.micro,ami-05b00365623a86bd3,my-key,ivan,Nav1S1te
+vm2,build-ec2-2,my-vpc,10.100.0.0/16,my-subnet,10.100.1.0/24,t3.small,ami-05b00365623a86bd3,my-key,ivan,Nav1S1te
