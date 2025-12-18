@@ -1,0 +1,3 @@
+key,vm_name,location,resource_group_name,virtual_network_name,virtual_network_address,subnet_name,subnet_address_prefixes,vm_size,admin_username,admin_password,image_publisher,image_offer,image_sku,image_version
+vm1,azurewin01,East US,build-rg-eastus,build-vnet-eastus,10.0.0.0/16,build-subnet-eastus,10.0.1.0/24,Standard_B2s,ivan,password,MicrosoftWindowsServer,WindowsServer,2019-Datacenter,latest
+
