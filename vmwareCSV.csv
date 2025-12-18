@@ -1,0 +1,9 @@
+server_name,os,cpu,memory_mb,datacenter,cluster,vm_folder,dns_domain,dns_servers,netmask1,netmask2,gateway1,vlan1,vlan2,network_adapter_type,datastore,template_name,ip1,ip2,disk1_gb,disk2_gb
+
+
+
+
+
+
+
+
